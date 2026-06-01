@@ -61,7 +61,8 @@ flutter:
 
   assets:
     - assets/billie_elish.png
-    - assets/Vector.png    
+    - assets/Vector.png 
+    - assets/diva_pop.png   
   
   fonts:
     - family: Satoshi

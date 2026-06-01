@@ -1,5 +1,5 @@
-import 'package:app_spotify/ui/splash_screen.dart';
 import 'package:flutter/material.dart';
+import '../ui/mode_screen.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -66,7 +66,7 @@ class HomePage extends StatelessWidget {
                     onPressed: (){
                       Navigator.push(
                         context,
-                        MaterialPageRoute(builder: (context) => SplashScreen()),
+                        MaterialPageRoute(builder: (context) => ModeScreen()),
                       );
                     },
                     style: ElevatedButton.styleFrom(

@@ -43,3 +43,50 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Android
+/android/.gradle/
+/android/local.properties
+/android/key.properties
+/android/app/google-services.json
+
+# iOS
+/ios/Pods/
+/ios/Podfile.lock
+/ios/Flutter/App.framework/
+/ios/Flutter/Flutter.framework/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/ephemeral/
+/ios/ServiceDefinitions.json
+
+# Web
+/build/web/
+/web/
+
+# Windows
+/windows/flutter/ephemeral/
+/windows/runner/debug_*.exe
+
+# Linux
+/linux/flutter/ephemeral/
+/linux/runner/debug_*
+
+# Mac
+/macos/Flutter/ephemeral/
+
+# Firebase
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+
+# Environment variables
+.env
+*.env
+
+# Keys and secrets
+*.pem
+*.p12
+*.key
+*.keystore
+
+# Pub
+pubspec.lock
